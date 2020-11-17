@@ -6,7 +6,7 @@ A Fabric anticheat.
 ## Current checks
 * Survival
    * `yesFall` - re-enables `NoFall` damage and checks for `Jesus` hack
-   * `noFly` - disables flying
+   * `noFly` - disables flying (flight, boatfly)
 * Creative
     * `preventStrangeCreativeItems` - prevents players in creative from getting NBT items (via hacked client or saved toolbars)
 
