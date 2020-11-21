@@ -11,4 +11,4 @@ A Fabric anticheat.
 * Creative
     * `preventStrangeCreativeItems` - prevents players in creative from getting NBT items (via hacked client or saved toolbars)
 
-Currently players are kicked out if they are detected for hacking. This will probably change in the future.
+~~Currently players are kicked out if they are detected for hacking. This will probably change in the future.~~
