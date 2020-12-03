@@ -19,5 +19,7 @@ A Fabric anticheat.
     * `antiTimer` - **BAD** timer check. Don't use it. You've been warned!
     * `preventElytraHacks` - prevents some *elytra control* hacks, still messy.
     * `checkForStrangeItems` - prevents players from getting strange NBT items (stacked totems, enchantments over lvl 5)
+Creative
+    * `preventCreativeStrangeItems` similar to `checkForStrangeItems`, but blocks all tags except for `BlockEntityTag`, used for block-picking. All tags are cleared when inventory is opened.
 
 ~~Currently players are kicked out if they are detected for hacking. This will probably change in the future.~~
