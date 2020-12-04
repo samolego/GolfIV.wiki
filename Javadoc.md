@@ -1,0 +1,1 @@
+Javadoc can be found [here](http://samolego.github.io/GolfIV/javadoc/).
