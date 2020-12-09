@@ -22,6 +22,9 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `antiTimer` - checks whether client is using `timer` check to speed up the game. Still not usable with internet lag.
     * `preventElytraHacks` - prevents some *elytra control* hacks, still messy.
     * `checkForStrangeItems` - prevents players from getting strange NBT items (stacked totems, incompatible enchantments etc.)
+    * `checkIllegalActions` - checks if player is moving / chatting / hitting while having the inventory open.
+    * `hitCheck` - checks for reach hacks or through-wall-hitting.
+    * `checkKillaura` - checks if fake player is getting hit to detect killaura.
 
 * Creative
     * `preventCreativeStrangeItems` similar to `checkForStrangeItems`, but blocks all tags except for `BlockEntityTag`, used for block-picking. All tags are cleared when inventory is opened.
