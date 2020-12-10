@@ -18,9 +18,9 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
 * Survival
     * `yesFall` - re-enables `NoFall` damage and checks for `Jesus` hack.
     * `noFly` - detects flying (flight, boatfly) - still experimental.
-    * `noSpeed` - detects speed hacks.
+    * `noSpeed` - ~~detects speed hacks.~~ Needs to be redone.
     * `antiTimer` - checks whether client is using `timer` check to speed up the game. Still not usable with internet lag.
-    * `preventElytraHacks` - prevents some *elytra control* hacks, still messy.
+    * `preventElytraHacks` - ~~prevents some *elytra control* hacks, still messy.~~ Needs to be redone.
     * `checkForStrangeItems` - prevents players from getting strange NBT items (stacked totems, incompatible enchantments etc.)
     * `checkIllegalActions` - checks if player is moving / chatting / hitting while having the inventory open.
     * `hitCheck` - checks for reach hacks or through-wall-hitting.
