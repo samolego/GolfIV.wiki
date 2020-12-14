@@ -25,7 +25,7 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `checkIllegalActions` - checks if player is moving / chatting / hitting while having the inventory open.
     * `hitCheck` - checks for reach hacks or through-wall-hitting.
     * `checkKillaura` - checks if fake player is getting hit to detect killaura.
-    * `removeHealthTags` - removes health tags from entity packets. Currently *breaks* vanilla mechanic of showing hearts of rideable entities.
+    * `removeHealthTags` - removes health tags from entity packets.
 
 * Creative
     * `preventCreativeStrangeItems` similar to `checkForStrangeItems`, but blocks all tags except for `BlockEntityTag`, used for block-picking. All tags are cleared when inventory is opened.
