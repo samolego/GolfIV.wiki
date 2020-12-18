@@ -23,8 +23,10 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `preventElytraHacks` - ~~prevents some *elytra control* hacks, still messy.~~ Needs to be redone.
     * `checkForStrangeItems` - prevents players from getting strange NBT items (stacked totems, incompatible enchantments etc.)
     * `checkIllegalActions` - checks if player is moving / chatting / hitting while having the inventory open.
-    * `hitCheck` - checks for reach hacks or through-wall-hitting.
-    * `checkKillaura` - checks if fake player is getting hit to detect killaura.
+    * `checkHitAngle` - Checks the angle at which player is hitting the entity.
+    * `checkHitDistance` - Checks if player is using reach hacks.
+    * `checkKillaura` - Checks for killaura by summoning a fake player.
+    * `checkWallHit` - Checks if player is hitting entity through wall.
     * `removeHealthTags` - removes health tags from entity packets.
 
 * Creative
