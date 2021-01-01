@@ -3,6 +3,7 @@ This is super non-production ready!
 It contains [STDOUT]s in code that may eat your log.
 Just kidding, but really make sure you don't use it in production.
 False positives are still a thing, your players might get spammed / kicked.
+~~There are some reports of players seeing Herobrine-like creatures. This mod is haunted.~~
 
 **Please** test before using!
 
