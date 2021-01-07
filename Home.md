@@ -18,7 +18,7 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
 
 * Survival
     * `yesFall` - re-enables `NoFall` damage and checks for `Jesus` hack.
-    * `checkFlight` - detects flying (flight, boatfly). Throws FP when in fluid
+    * `checkFlight` - detects flying (flight). No boatfly detection yet
     * `noSpeed` - ~~detects speed hacks.~~ Needs to be redone.
     * `antiTimer` - ~~checks whether client is using `timer` check to speed up the game. Still not usable with internet lag.~~ Needs to be redone.
     * `preventElytraHacks` - ~~prevents some *elytra control* hacks, still messy.~~ Needs to be redone.
