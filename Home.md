@@ -26,7 +26,8 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `checkIllegalActions` - checks if player is moving / chatting / hitting while having the inventory open.
     * `checkHitAngle` - Checks the angle at which player is hitting the entity.
     * `checkHitDistance` - Checks if player is using reach hacks.
-    * `checkKillaura` - Checks for killaura by summoning a fake player.
+    * `checkKillaura` - Checks for killaura by checking angles, at too high accuracy also summons a fake player.
+    * `checkAntiKnockback` - Checks for antiknockback hacks.
     * `checkWallHit` - Checks if player is hitting entity through wall.
     * `removeHealthTags` - removes health tags from entity packets.
 
