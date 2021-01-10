@@ -20,16 +20,17 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `yesFall` - re-enables `NoFall` damage and checks for `Jesus` hack.
     * `checkFlight` - detects flying (flight). No boatfly detection yet
     * `noSpeed` - ~~detects speed hacks.~~ Needs to be redone.
-    * `antiTimer` - ~~checks whether client is using `timer` check to speed up the game. Still not usable with internet lag.~~ Needs to be redone.
+    * `antiTimer` - checks whether client is using `timer` check to speed up the game. Probably throws FPs.
     * `preventElytraHacks` - ~~prevents some *elytra control* hacks, still messy.~~ Needs to be redone.
     * `checkForStrangeItems` - prevents players from getting strange NBT items (stacked totems, incompatible enchantments etc.)
     * `checkIllegalActions` - checks if player is moving / chatting / hitting while having the inventory open.
     * `checkHitAngle` - Checks the angle at which player is hitting the entity.
     * `checkHitDistance` - Checks if player is using reach hacks.
     * `checkKillaura` - Checks for killaura by checking angles, at too high accuracy also summons a fake player.
-    * `checkAntiKnockback` - Checks for antiknockback hacks.
+    * `checkAntiKnockback` - Checks for antiknockback hacks. Probably throws FPs.
     * `checkWallHit` - Checks if player is hitting entity through wall.
     * `removeHealthTags` - removes health tags from entity packets.
+    * `removeTeleportData` - if player teleports out of render distance, the coordinates will not be saved.
 
 * Creative
     * `preventCreativeStrangeItems` similar to `checkForStrangeItems`, but blocks all tags except for `BlockEntityTag`, used for block-picking. All tags are cleared when inventory is opened.
