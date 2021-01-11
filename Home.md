@@ -30,7 +30,7 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `checkAntiKnockback` - Checks for antiknockback hacks. Probably throws FPs.
     * `checkWallHit` - Checks if player is hitting entity through wall.
     * `removeHealthTags` - removes health tags from entity packets.
-    * `removeTeleportData` - if player teleports out of render distance, the coordinates will not be saved.
+    * `removeTeleportData` - if player teleports out of client's render distance, their coordinates will not be sent to the client.
 
 * Creative
     * `preventCreativeStrangeItems` similar to `checkForStrangeItems`, but blocks all tags except for `BlockEntityTag`, used for block-picking. All tags are cleared when inventory is opened.
