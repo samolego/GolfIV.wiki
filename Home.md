@@ -21,7 +21,7 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `checkFlight` - detects flying (flight). No boatfly detection yet
     * `noSpeed` - Cancels *some* speed hacks.
     * `antiTimer` - checks whether client is using `timer` check to speed up the game. Probably throws FPs.
-    * `preventElytraHacks` - ~~prevents some *elytra control* hacks, still messy.~~ Needs to be redone.
+    * `checkElytraFlight` - Detects *some* elytra hacks.
     * `checkForStrangeItems` - prevents players from getting strange NBT items (stacked totems, incompatible enchantments etc.)
     * `checkIllegalActions` - checks if player is moving / chatting / hitting while having the inventory open.
     * `checkHitAngle` - Checks the angle at which player is hitting the entity.
