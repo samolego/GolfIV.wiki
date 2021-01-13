@@ -29,6 +29,7 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `checkKillaura` - Checks for killaura by summoning a fake player at too high hit accuracy.
     * `checkAntiKnockback` - Checks for antiknockback hacks. Probably throws FPs.
     * `checkWallHit` - Checks if player is hitting entity through wall.
+    * `checkSkinBlink` - Checks for skin blinking hacks.
     * `removeHealthTags` - Removes health tags from entity packets.
     * `removeTeleportData` - If player teleports out of client's render distance, their coordinates will not be sent to the client.
     * `removeEquipmentTags` - Removes equipment tags for entities (e.g item durability, enchants, stack size, etc.).
