@@ -14,7 +14,7 @@ A Fabric anticheat.
 
 ## Current checks
 
-For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo_lego/golfiv/storage/GolfConfig.Main.html).
+For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo_lego/golfiv/storage/GolfConfig.html).
 
 * Survival
     * `yesFall` - Re-enables `NoFall` damage and checks for `Jesus` hack.
