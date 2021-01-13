@@ -20,7 +20,7 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `yesFall` - Re-enables `NoFall` damage and checks for `Jesus` hack.
     * `checkFlight` - Detects flying (flight). No boatfly detection yet. Triggers FP when sliding down the honey blocks.
     * `noSpeed` - Cancels *some* speed hacks.
-    * `antiTimer` - Checks whether client is using `timer` check to speed up the game. Probably throws FPs.
+    * `antiTimer` - Checks whether client is using `timer` check to speed up the game.
     * `checkElytraFlight` - Detects *some* elytra hacks.
     * `checkForStrangeItems` - Prevents players from getting strange NBT items (stacked totems, incompatible enchantments etc.)
     * `checkIllegalActions` - Checks if player is moving / chatting / hitting while having the inventory open.
