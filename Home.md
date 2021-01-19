@@ -33,6 +33,7 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `removeHealthTags` - Removes health tags from entity packets.
     * `removeTeleportData` - If player teleports out of client's render distance, their coordinates will not be sent to the client.
     * `removeEquipmentTags` - Removes equipment tags for entities (e.g item durability, enchants, stack size, etc.).
+    * `pathSoundExploits` - Removes real coordinates from sound events if they are of render distance.
 
 * Creative
     * `preventCreativeStrangeItems` - Similar to `checkForStrangeItems`, but blocks all tags except for `BlockEntityTag`, used for block-picking. All tags are cleared when inventory is opened.
