@@ -39,3 +39,4 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
     * `preventCreativeStrangeItems` - Similar to `checkForStrangeItems`, but blocks all tags except for `BlockEntityTag`, used for block-picking. All tags are cleared when inventory is opened.
 
 ~~Currently players are kicked out if they are detected for hacking. This will probably change in the future.~~ Wanna help design a punishment system? See [#3](https://github.com/samolego/GolfIV/issues/3)
+If you want to disable kicking, make sure that dev mode is set to `true` in config.
