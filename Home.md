@@ -26,6 +26,7 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
 ### Duplication
 * `patchSaveLimit` - prevents the exception of data not saving by ignoring the data above the Java DataOutput limit
 * `patchGravityBlock` - prevents gravity block duplication
+* `patchDeathDuplication` - prevents duplicating inventory if player dies after disconnect
 
 ### Combat
 * `preventWallHit` - prevents hitting entities through walls
