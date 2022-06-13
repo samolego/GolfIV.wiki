@@ -32,3 +32,6 @@ For latest info see [javadoc](https://samolego.github.io/GolfIV/javadoc/org/samo
 * `preventWallHit` - prevents hitting entities through walls
 * `checkHitDistance` - prevents hitting entities from too far away
 * `checkHitAngle` - checks the angle at which player is trying to hit the entity
+
+### Other
+* `inflictNetherRoofDamage` - at which y level inflict damage on nether roof (e.g. `128` to inflict upon stepping on bedrock) (`-1` to disable). 
